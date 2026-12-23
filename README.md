@@ -96,7 +96,7 @@ The selected XGBoost model generated a forecast for **1–7 January 2024**, foll
 
 For a detailed explanation of every chart, including its meaning, how to read it, and what the results indicate:
 
-📘 **[Read the Chart Interpretation Guide](docs/AQI_Kanpur_Chart_Interpretation_Guide.pdf)**
+📘 **[Read the Chart Interpretation Guide](https://github.com/arsalanmohd13482-blip/AQI-Prediction/blob/261f52700503b4d58b08ac4a51e80eda2af43ee8/Plots/AQI_Kanpur_Chart_Interpretation_Guide.pdf)**
 
 ## 📁 Repository Structure
 
