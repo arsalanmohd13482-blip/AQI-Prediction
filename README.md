@@ -46,22 +46,23 @@ The goal is to identify pollution patterns, understand the relationship between 
 ## 📈 Key Visualizations
 
 ### 1. Historical AQI Trend
-![Daily AQI Trend](plots/01_daily_aqi_trend.png)
+[Daily AQI Trend](https://github.com/arsalanmohd13482-blip/AQI-Prediction/blob/616619f7dccc200d18e127d645ace78a7a5167f3/Plots/Rolling_mean_std.png)
 
 ### 2. AQI Distribution
-![AQI Distribution](plots/02_aqi_distribution.png)
+[AQI Distribution](https://github.com/arsalanmohd13482-blip/AQI-Prediction/blob/616619f7dccc200d18e127d645ace78a7a5167f3/Plots/AQI_Distribution.png)
 
 ### 3. Monthly AQI Pattern
-![Monthly AQI](plots/03_avg_aqi_by_month.png)
+[Monthly AQI](https://github.com/arsalanmohd13482-blip/AQI-Prediction/blob/616619f7dccc200d18e127d645ace78a7a5167f3/Plots/Average_aqi_by_month.png)
 
 ### 4. Pollutant Correlation
-![Pollutant Correlation](plots/04_pollutant_correlation.png)
+[Pollutant Correlation](https://github.com/arsalanmohd13482-blip/AQI-Prediction/blob/616619f7dccc200d18e127d645ace78a7a5167f3/Plots/Pollutant_correlation.png)
 
 ### 5. Actual vs Predicted AQI
-![Actual vs Predicted](plots/07_actual_vs_predicted.png)
+[Actual vs Predicted](https://github.com/arsalanmohd13482-blip/AQI-Prediction/blob/616619f7dccc200d18e127d645ace78a7a5167f3/Plots/Actual_vs_predicted.png
+)
 
 ### 6. Feature Importance
-![Feature Importance](plots/08_feature_importance.png)
+[Feature Importance](https://github.com/arsalanmohd13482-blip/AQI-Prediction/blob/616619f7dccc200d18e127d645ace78a7a5167f3/Plots/feature_importance.png)
 
 ## 🏆 Model Performance
 
@@ -87,7 +88,7 @@ The goal is to identify pollution patterns, understand the relationship between 
 
 The selected XGBoost model generated a forecast for **1–7 January 2024**, following the final historical observation.
 
-![AQI Forecast](plots/10_historical_and_forecast.png)
+[AQI Forecast](https://github.com/arsalanmohd13482-blip/AQI-Prediction/blob/616619f7dccc200d18e127d645ace78a7a5167f3/Plots/Historical_and_forecast.png)
 
 *Note: This is a historical notebook forecast, not a live AQI prediction. Future pollutant lag values were held at their last observed values.*
 
